@@ -1,1 +1,4 @@
-Welcome to the System-killer-2.0 wiki!
+Bem vindo a System-killer-2.0 wiki!
+
+***
+Não faça nada de errado bro!!!
