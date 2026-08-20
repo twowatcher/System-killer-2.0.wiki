@@ -93,6 +93,3 @@ No Studio, use **Test > Clients and Servers** com pelo menos 2 jogadores simulad
 ---
 
 Qualquer dúvida, abre uma issue. E de novo: créditos sempre, por favor. 🖤
-
-
-![alt](https://soonxx.edgeone.dev/file.png)
