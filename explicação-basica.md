@@ -1,4 +1,7 @@
-### Introdução:
+### Introdução
 
- Ola! se voce esta aqui é provavelmente por causa dos meus scripts em luau. eu sempre achei dificil criar um jogo até eu descobrir o roblox estudio e o estudio lite, provavelmente o estudio mais facil do mundo.
- O killer system foi criado para o meu jogo e deu mais trabalho do que eu pensava, então aproveitando tamanho detalhe eu decidi publicar ele, acho que isso vai ajudar bastante voces!
+Olá! Se você está aqui, é provavelmente por causa dos meus scripts em Luau.
+
+Eu sempre achei difícil criar um jogo, até eu descobrir o Roblox Studio e o Studio Lite — provavelmente o studio mais fácil do mundo.
+
+O **Killer System** foi criado para o meu próprio jogo, e deu mais trabalho do que eu imaginava. Aproveitando todo esse detalhe, decidi publicar ele — acho que isso vai ajudar bastante vocês!
