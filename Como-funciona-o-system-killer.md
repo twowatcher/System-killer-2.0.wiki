@@ -559,5 +559,3 @@ Lobby
 
 Essa arquitetura permite adicionar futuramente novos **Killers, Survivors, Tools, habilidades, mapas, sistemas de moedas, XP, níveis e outras mecânicas** sem precisar reconstruir todo o sistema.
 
-> 💡 **Dica:** se você estiver modificando o sistema, mantenha as etapas do round separadas. Isso facilita bastante a manutenção e evita que uma alteração no sistema de respawn quebre o timer ou a escolha do Killer.
-
